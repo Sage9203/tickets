@@ -1,7 +1,9 @@
 name: Windows acceptance
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - ci/windows-acceptance
 
 permissions:
   contents: read
